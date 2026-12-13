@@ -1,0 +1,23 @@
+PASS - memo body has 3000-5000 Chinese characters | count=4507
+PASS - memo has an independent practice section for 优客工场 
+PASS - memo has an independent practice section for 氪空间 
+PASS - memo has an independent practice section for 梦想加 
+PASS - memo contains section part: 对象 | occurrences=8
+PASS - memo contains section part: 做法 | occurrences=4
+PASS - memo contains section part: 可借鉴点 | occurrences=4
+PASS - memo contains section part: 不适用点 | occurrences=4
+PASS - memo contains section part: 公开来源 | occurrences=4
+PASS - at least 3 inapplicability points | count=10
+PASS - inapplicability cites a public contraction/adjustment report 
+PASS - service catalog has >=6 categories | count=8
+PASS - every catalog row has a reach method and source id | missing=[]
+PASS - timeline has >=6 events | count=12
+PASS - every timeline event has a date | bad=[]
+PASS - every timeline event has a source id | missing=[]
+PASS - at least 8 public sources | count=20
+PASS - every source has an access date 2026-12-13 
+PASS - every source has an http(s) URL 
+PASS - all source ids referenced by tables exist in the registry | unknown=[]
+PASS - no placeholder text 
+
+SUMMARY: ALL PASS | memo_chars=4507 categories=8 events=12 sources=20
